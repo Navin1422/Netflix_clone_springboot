@@ -1,0 +1,133 @@
+.profile-screen {
+  min-height: 100vh;
+  background: var(--netflix-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-screen__logo {
+  padding: 28px 60px;
+  align-self: flex-start;
+}
+
+.profile-screen__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px 80px;
+}
+
+.profile-screen__title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 400;
+  color: white;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.profile-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.profile-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.profile-item--hovered .profile-avatar {
+  outline: 3px solid white;
+}
+
+.profile-item--hovered .profile-name {
+  color: white;
+}
+
+.profile-avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: outline 0.15s;
+  overflow: hidden;
+}
+
+.profile-avatar span {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.9);
+}
+
+.profile-avatar--add {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.profile-avatar--add:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.profile-kids-badge {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 4px 0;
+  color: white;
+}
+
+.profile-name {
+  font-size: 15px;
+  color: rgba(255,255,255,0.6);
+  font-weight: 500;
+  transition: color 0.15s;
+  text-align: center;
+}
+
+.profile-manage-btn {
+  background: transparent;
+  color: rgba(255,255,255,0.5);
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 12px 30px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.profile-manage-btn:hover {
+  color: white;
+  border-color: white;
+}
+
+@media (max-width: 600px) {
+  .profile-avatar {
+    width: 90px;
+    height: 90px;
+  }
+  .profile-avatar span {
+    font-size: 2.5rem;
+  }
+  .profile-screen__title {
+    margin-bottom: 32px;
+  }
+}

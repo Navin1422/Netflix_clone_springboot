@@ -1,0 +1,11 @@
+.home {
+  background-color: var(--netflix-dark);
+  min-height: 100vh;
+}
+
+.home__rows {
+  margin-top: -180px;
+  position: relative;
+  z-index: 10;
+  padding-bottom: 40px;
+}

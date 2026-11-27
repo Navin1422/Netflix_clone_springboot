@@ -1,0 +1,323 @@
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.login-screen__bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.login-screen__bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-screen__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.login-nav {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+.netflix-logo-login {
+  width: 134px;
+  height: 36px;
+}
+
+.login-nav__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login-nav__lang {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+  padding: 6px 28px 6px 12px;
+  font-size: 13px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.login-nav__btn {
+  background: var(--netflix-red);
+  color: white;
+  padding: 7px 17px;
+  border-radius: 3px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.login-nav__btn:hover {
+  background: #f6121d;
+}
+
+.login-main {
+  position: relative;
+  z-index: 10;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.login-box {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 60px 68px;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 450px;
+}
+
+.login-box__title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: white;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-input {
+  width: 100%;
+  padding: 24px 16px 8px;
+  background: #333;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: white;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  border-color: #aaa;
+}
+
+.form-group--error .form-input {
+  border-color: #e87c03;
+  background: #333;
+}
+
+.form-label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255,255,255,0.5);
+  font-size: 16px;
+  pointer-events: none;
+  transition: all 0.2s;
+}
+
+.form-input:not(:placeholder-shown) + .form-label,
+.form-input:focus + .form-label {
+  top: 10px;
+  transform: none;
+  font-size: 11px;
+  color: rgba(255,255,255,0.4);
+}
+
+.form-show-btn {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  color: rgba(255,255,255,0.7);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.form-error {
+  color: #e87c03;
+  font-size: 13px;
+  margin-top: 4px;
+  padding-left: 2px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 16px;
+  background: var(--netflix-red);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 4px;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background: #f6121d;
+}
+
+.login-or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255,255,255,0.5);
+  font-size: 14px;
+}
+
+.login-or__line {
+  flex: 1;
+  height: 1px;
+  background: rgba(255,255,255,0.3);
+}
+
+.login-code-btn {
+  width: 100%;
+  padding: 14px;
+  background: rgba(100,100,100,0.4);
+  color: white;
+  font-size: 15px;
+  border-radius: 4px;
+  border: none;
+  transition: background 0.2s;
+}
+
+.login-code-btn:hover {
+  background: rgba(100,100,100,0.6);
+}
+
+.login-forgot {
+  color: rgba(255,255,255,0.7);
+  font-size: 14px;
+  text-align: right;
+  transition: color 0.2s;
+}
+
+.login-forgot:hover {
+  text-decoration: underline;
+}
+
+.login-remember {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.7);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.checkbox-label input[type=checkbox] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--netflix-red);
+}
+
+.login-box__signup {
+  font-size: 15px;
+  color: rgba(255,255,255,0.6);
+}
+
+.login-box__signup-link {
+  color: white;
+  font-weight: 500;
+}
+
+.login-box__signup-link:hover {
+  text-decoration: underline;
+}
+
+.login-box__recaptcha {
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  line-height: 1.5;
+}
+
+.login-box__learn {
+  color: #0071eb;
+}
+
+.login-footer {
+  position: relative;
+  z-index: 10;
+  background: rgba(0,0,0,0.75);
+  padding: 32px 60px;
+}
+
+.login-footer__inner {
+  max-width: 1000px;
+}
+
+.login-footer__questions {
+  font-size: 14px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 20px;
+}
+
+.login-footer__questions a {
+  color: rgba(255,255,255,0.5);
+}
+
+.login-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.login-footer__link {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  transition: color 0.2s;
+}
+
+.login-footer__link:hover {
+  text-decoration: underline;
+  color: rgba(255,255,255,0.7);
+}
+
+.login-footer__lang {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: rgba(255,255,255,0.7);
+  padding: 6px 28px 6px 12px;
+  font-size: 13px;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .login-nav {
+    padding: 20px 24px;
+  }
+  .login-box {
+    padding: 40px 24px;
+  }
+  .login-footer {
+    padding: 32px 24px;
+  }
+}

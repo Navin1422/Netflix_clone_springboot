@@ -1,0 +1,85 @@
+.footer {
+  background: var(--netflix-dark);
+  padding: 60px 60px 40px;
+  color: rgba(255,255,255,0.5);
+}
+
+.footer__inner {
+  max-width: 1000px;
+}
+
+.footer__questions {
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.footer__questions a {
+  color: rgba(255,255,255,0.5);
+  text-decoration: underline;
+}
+
+.footer__questions a:hover {
+  color: rgba(255,255,255,0.8);
+}
+
+.footer__links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.footer__link-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__link {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  transition: color 0.2s;
+}
+
+.footer__link:hover {
+  color: rgba(255,255,255,0.8);
+  text-decoration: underline;
+}
+
+.footer__language {
+  margin-bottom: 24px;
+}
+
+.footer__language-select {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.4);
+  color: rgba(255,255,255,0.7);
+  padding: 8px 32px 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.footer__language-select option {
+  background: #141414;
+}
+
+.footer__copy {
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+}
+
+@media (max-width: 950px) {
+  .footer {
+    padding: 60px 24px 40px;
+  }
+  .footer__links {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
